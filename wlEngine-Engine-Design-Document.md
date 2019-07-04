@@ -32,11 +32,8 @@ you can think of `MemoryChunk` as a vector that stores the objects. It tracks th
 #### `EngineManager` 
  `EngineManager` a special manager which is the entry point and "the manager" of the engine. `EngineManager` is used to initialize all the systems and other managers. It's also used to loop all the systems.
 
----
 ## Components
 
----
 ## Systems
 
----
 ## Managers
